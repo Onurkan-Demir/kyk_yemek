@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ee">
+  <meta name="description" content="Manisa KYK yurtlarının Aralık 2026 kahvaltı, akşam yemeği ve al götür menüsünü gün gün incele.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>KYK Menü · Manisa</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-cutlery" viewBox="0 0 24 24"><path d="M4 3v5a3 3 0 0 0 6 0V3M7 3v18M20 21V3c-3 1-5 4-5 8v3h5"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 10-8 10S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h2m4 0h2"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 15.3A8.8 8.8 0 0 1 8.7 3.5a8.8 8.8 0 1 0 11.8 11.8Z"/><path d="M17 4v5m-2.5-2.5h5"/></symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 7h14l1.4 12a1.5 1.5 0 0 1-1.5 1.7H5.1A1.5 1.5 0 0 1 3.6 19L5 7Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></symbol>
+      <symbol id="i-apple" viewBox="0 0 24 24"><path d="M12 9c-1.8-1.8-6-2.7-7.5 1.6-1.2 3.5 1.4 9.2 3.5 10 1.4.5 2.4-.6 4-.6s2.6 1.1 4 .6c2.1-.8 4.7-6.5 3.5-10C18 6.3 13.8 7.2 12 9Zm0 0c0-3 1-5 4.5-6"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#menu-title">Menüye geç</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <span class="brand"><span class="brand-mark"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#i-cutlery"></use></svg></span>KYK Menü</span>
+      <span class="location"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#i-pin"></use></svg> Manisa</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="active-date">
+      <span class="hero-label" id="day-status"></span>
+      <h1 id="active-date" aria-live="polite"></h1>
+      <p class="hero-weekday" id="active-weekday"></p>
+      <p class="outside-note" id="outside-note" hidden>Bugünün menüsü Aralık 2026 listesinde bulunmuyor.</p>
+    </section>
+
+    <section class="date-panel" aria-labelledby="month-label">
+      <div class="date-top">
+        <h2 id="month-label">Aralık 2026</h2>
+        <div class="date-actions">
+          <button type="button" class="text-button today-button" id="today" hidden>Bugün</button>
+          <button type="button" class="text-button" id="open-calendar" aria-haspopup="dialog"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#i-calendar"></use></svg> Takvim</button>
+        </div>
+      </div>
+      <div class="week-nav">
+        <button type="button" class="icon-button" id="previous-week" aria-label="Önceki hafta"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#i-left"></use></svg></button>
+        <div class="week-days" id="week-days" role="group" aria-label="Haftanın günleri"></div>
+        <button type="button" class="icon-button" id="next-week" aria-label="Sonraki hafta"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#i-right"></use></svg></button>
+      </div>
+    </section>
+
+    <section class="menu-section" aria-labelledby="menu-title">
+      <h2 class="section-title" id="menu-title" tabindex="-1">Günün menüsü</h2>
+      <div class="meal-tabs" role="tablist" aria-label="Öğün seç">
+        <button type="button" class="meal-tab" role="tab" id="tab-breakfast" aria-controls="panel-breakfast" aria-selected="true"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#i-sun"></use></svg> Kahvaltı</button>
+        <button type="button" class="meal-tab" role="tab" id="tab-dinner" aria-controls="panel-dinner" aria-selected="false" tabindex="-1"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#i-moon"></use></svg> Akşam yemeği</button>
+        <button type="button" class="meal-tab" role="tab" id="tab-takeaway" aria-controls="panel-takeaway" aria-selected="false" tabindex="-1"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#i-bag"></use></svg> Al Götür</button>
+      </div>
+      <article class="menu-card" role="tabpanel" id="panel-breakfast" aria-labelledby="tab-breakfast" tabindex="0"></article>
+      <article class="menu-card" role="tabpanel" id="panel-dinner" aria-labelledby="tab-dinner" tabindex="0" hidden></article>
+      <article class="menu-card" role="tabpanel" id="panel-takeaway" aria-labelledby="tab-takeaway" tabindex="0" hidden></article>
+    </section>
+    <noscript><p>Menüyü görüntülemek için tarayıcında JavaScript’i etkinleştir.</p></noscript>
+  </main>
+
+  <footer class="wrap">
+    <p>Kaynak · Manisa Gençlik ve Spor İl Müdürlüğü</p>
+  </footer>
+
+  <dialog id="calendar" aria-labelledby="calendar-title">
+    <div class="calendar-top">
+      <h2 id="calendar-title">Aralık 2026</h2>
+      <form method="dialog"><button class="icon-button" aria-label="Takvimi kapat"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#i-close"></use></svg></button></form>
+    </div>
+    <div class="calendar-grid" id="calendar-grid" role="group" aria-label="Aralık günleri"></div>
+  </dialog>
+
+  <script defer src="./data/aralik-2026.js"></script>
+  <script defer src="./assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+Manisa KYK Menü · Aralık 2026
+
+Çalıştırma
+1. kyk-menu.zip dosyasını tamamen çıkar.
+2. kyk-menu klasöründeki index.html dosyasını tarayıcıda aç.
+3. Tarih seçmek için Takvim'i, bugüne dönmek için Bugün'ü kullan.
+
+Web'de yayımlama
+kyk-menu klasörünün içindeki index.html, assets ve data öğelerini
+statik barındırma alanının aynı dizinine yükle. Menü tarayıcıda
+çalışır. Paket kurulumu veya sunucu kodu gerekmez.
+
+Dosyalar
+index.html             Sayfa ve kontroller
+assets/styles.css      Mobil ve masaüstü tasarım
+assets/app.js         Tarih, takvim ve öğün işlemleri
+assets/menu-kapak.webp  Kapak görseli
+assets/fonts/         Yerel yazı tipleri ve lisansları
+data/aralik-2026.js   31 günlük menü listesi
+
+İstanbul saatine göre bugünün menüsü açılır. Menü takvimi 1–31 Aralık
+2026 tarihlerini kapsar. Al Götür dosyasında bulunan menü numaraları ve
+meyveler gösterilir. Kaynak Excel'de paket içerikleri listelenmemiştir.
